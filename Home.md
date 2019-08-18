@@ -1,9 +1,8 @@
 Welcome to the RepMyBlock wiki!
 
-Just created a Virtual Box and need to put it somewhere for people to download.
-You can download the Virtual Box OVA file from the Dropbox: https://www.dropbox.com/sh/sgqaf6eu6qap0aw/AADbvEx_7fSmvBwV5giwmW50a
-
-Once you download the Virtual Machine, you need to login.
+1. Download the Virtual Box application: https://www.virtualbox.org/
+2. You can download the Virtual Box OVA file from the Dropbox: https://www.dropbox.com/sh/sgqaf6eu6qap0aw/AADbvEx_7fSmvBwV5giwmW50a
+3. Once you start the Virtual Machine, the username and password to login are:
 The username is usracct
 The password is usracct
 
