@@ -1,11 +1,9 @@
 The branding guide is located at https://www.dropbox.com/sh/ax5i1iavichujxb/AACikuKfrRunvnDsfcpsg1BAa
 
-**Font: **
-
+# **Font:**
 Monserrat
 
-**Colors: **
-
+# **Colors:**
 PRIMARY RED
 PANTONE 219C CMYK 0c95m45y0k RGB 238/46/98 HTML #EE2E62
 
