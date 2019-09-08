@@ -18,7 +18,7 @@ inet **192.168.XXX.XXX**  netmask 255.255.255.0  broadcast 192.168.199.255</PRE>
 7. Clone your GitReposatory
 <I>git clone https://github.com/theochino/RepMyBlock.git</I>
 8. Go to the SetupData directory and run ./Setup.sh
-<PRE>cd SetupData<BR>
+<PRE>cd SetupData
 ./Setup.sh</PRE>
 9. If you setup your Host as per the networking instructions, go to https://dev-repmyblock.repmyblock.nyc and you should see the link <B>Test site for Get Involved</B> and should get the page with two options, RUN FOR COUNTY COMMITTEE and NOMINATE.
 10. Setup the database.
