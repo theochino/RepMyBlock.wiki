@@ -29,5 +29,5 @@ inet **192.168.XXX.XXX**  netmask 255.255.255.0  broadcast 192.168.199.255</PRE>
 10. Setup the database.
 
 ### Logs
-The database error log is located at **/tmp/DBError_<IPADDRESS>.txt**
+The database error log is located at **/tmp/DBError_<IPADDRESS>.txt**<BR>
 The webservers logs are located in the **/var/log/ngnix** directory
